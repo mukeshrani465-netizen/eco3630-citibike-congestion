@@ -1,6 +1,8 @@
 group,growth_inside_pct,growth_outside_pct,did_pp
-all trips,5.26,6.81,-1.55
-member,7.25,10.85,-3.61
-casual,-5.05,-8.8,3.75
-classic_bike,-11.5,-7.67,-3.83
-electric_bike,15.99,13.46,2.53
+All trips,5.26,6.81,-1.55
+Members,7.25,10.85,-3.61
+Casual riders,-5.05,-8.8,3.75
+Classic bikes,-11.5,-7.67,-3.83
+E-bikes,15.99,13.46,2.53
+Weekdays,5.73,7.72,-1.99
+Weekends,3.8,4.54,-0.74
